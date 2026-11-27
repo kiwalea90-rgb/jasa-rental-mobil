@@ -1,0 +1,777 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Depok Trans - Jasa Rental Mobil Terpercaya di Depok</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome untuk Ikon -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        primary: '#1E40AF', // Biru elegan
+                        secondary: '#F59E0B', // Kuning/Amber aksen
+                        dark: '#0F172A',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="font-sans text-slate-800 bg-slate-50 antialiased selection:bg-primary selection:text-white">
+
+    <!-- Navbar -->
+    <nav class="fixed w-full z-50 bg-white/95 backdrop-blur-md shadow-sm transition-all duration-300" id="navbar">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo -->
+                <a href="#" class="flex items-center space-x-3">
+                    <div class="w-10 h-10 bg-primary rounded-xl flex items-center justify-center text-white text-xl shadow-md">
+                        <i class="fa-solid fa-car-side"></i>
+                    </div>
+                    <div>
+                        <span class="font-extrabold text-xl tracking-tight text-dark">Depok<span class="text-primary">Trans</span></span>
+                        <span class="block text-[10px] font-medium text-slate-500 uppercase tracking-wider">Rent Car & Tour</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#beranda" class="text-sm font-medium text-slate-600 hover:text-primary transition">Beranda</a>
+                    <a href="#armada" class="text-sm font-medium text-slate-600 hover:text-primary transition">Daftar Armada</a>
+                    <a href="#layanan" class="text-sm font-medium text-slate-600 hover:text-primary transition">Layanan</a>
+                    <a href="#syarat" class="text-sm font-medium text-slate-600 hover:text-primary transition">Syarat & Ketentuan</a>
+                    <a href="#kontak" class="text-sm font-medium text-slate-600 hover:text-primary transition">Lokasi</a>
+                </div>
+
+                <!-- CTA Button -->
+                <div class="hidden md:flex items-center space-x-4">
+                    <a href="#booking-section" class="bg-primary hover:bg-blue-800 text-white text-sm font-semibold px-5 py-2.5 rounded-xl shadow-md hover:shadow-lg transition transform hover:-translate-y-0.5">
+                        Pesan Sekarang
+                    </a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" class="text-slate-600 hover:text-primary p-2 focus:outline-none">
+                        <i class="fa-solid fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu Dropdown -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-slate-100 px-4 pt-2 pb-6 space-y-2 shadow-lg">
+            <a href="#beranda" class="block px-3 py-2.5 rounded-lg text-base font-medium text-slate-700 hover:bg-slate-50 hover:text-primary">Beranda</a>
+            <a href="#armada" class="block px-3 py-2.5 rounded-lg text-base font-medium text-slate-700 hover:bg-slate-50 hover:text-primary">Daftar Armada</a>
+            <a href="#layanan" class="block px-3 py-2.5 rounded-lg text-base font-medium text-slate-700 hover:bg-slate-50 hover:text-primary">Layanan</a>
+            <a href="#syarat" class="block px-3 py-2.5 rounded-lg text-base font-medium text-slate-700 hover:bg-slate-50 hover:text-primary">Syarat & Ketentuan</a>
+            <a href="#kontak" class="block px-3 py-2.5 rounded-lg text-base font-medium text-slate-700 hover:bg-slate-50 hover:text-primary">Lokasi</a>
+            <div class="pt-2">
+                <a href="#booking-section" class="block w-full text-center bg-primary text-white font-semibold px-5 py-3 rounded-xl shadow">
+                    Pesan Sekarang
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="beranda" class="pt-28 pb-16 md:pt-36 md:pb-24 bg-gradient-to-br from-slate-900 via-blue-950 to-slate-900 text-white relative overflow-hidden">
+        <!-- Decorative Background Elements -->
+        <div class="absolute top-0 right-0 -mr-20 -mt-20 w-96 h-96 rounded-full bg-blue-600/20 blur-3xl"></div>
+        <div class="absolute bottom-0 left-0 -ml-20 -mb-20 w-80 h-80 rounded-full bg-amber-500/10 blur-3xl"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                <!-- Text Content -->
+                <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+                    <div class="inline-flex items-center space-x-2 bg-white/10 border border-white/20 px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium text-amber-300">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <span>Melayani Seluruh Area Kota Depok & Jabodetabek</span>
+                    </div>
+                    <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-tight">
+                        Sewa Mobil di Depok <span class="text-transparent bg-clip-text bg-gradient-to-r from-amber-400 to-amber-200">Mudah, Aman & Nyaman</span>
+                    </h1>
+                    <p class="text-slate-300 text-base sm:text-lg max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+                        Tersedia layanan lepas kunci maupun dengan supir berpengalaman. Unit keluaran terbaru, bersih, terawat, dan siap antar jemput ke Margonda, Cinere, Sawangan, Cibubur, hingga Bandara Soekarno-Hatta.
+                    </p>
+                    <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-2">
+                        <a href="#armada" class="w-full sm:w-auto bg-secondary hover:bg-amber-600 text-slate-900 font-bold px-8 py-4 rounded-xl shadow-lg shadow-amber-500/20 transition transform hover:-translate-y-0.5 text-center">
+                            Lihat Pilihan Mobil
+                        </a>
+                        <a href="https://wa.me/6281234567890?text=Halo%20Depok%20Trans,%20saya%20ingin%20tanya%20ketersediaan%20mobil" target="_blank" class="w-full sm:w-auto bg-white/10 hover:bg-white/20 border border-white/20 text-white font-semibold px-8 py-4 rounded-xl transition flex items-center justify-center space-x-2">
+                            <i class="fa-brands fa-whatsapp text-xl text-green-400"></i>
+                            <span>Chat WhatsApp</span>
+                        </a>
+                    </div>
+                    <!-- Trust Badges -->
+                    <div class="grid grid-cols-3 gap-4 pt-6 border-t border-white/10 max-w-lg mx-auto lg:mx-0">
+                        <div>
+                            <p class="text-2xl sm:text-3xl font-extrabold text-white">50+</p>
+                            <p class="text-xs text-slate-400">Unit Terawat</p>
+                        </div>
+                        <div>
+                            <p class="text-2xl sm:text-3xl font-extrabold text-white">24/7</p>
+                            <p class="text-xs text-slate-400">Layanan Darurat</p>
+                        </div>
+                        <div>
+                            <p class="text-2xl sm:text-3xl font-extrabold text-white">4.9/5</p>
+                            <p class="text-xs text-slate-400">Rating Pelanggan</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Hero Image / Quick Booking Card -->
+                <div class="lg:col-span-5" id="booking-section">
+                    <div class="bg-white text-slate-800 p-6 sm:p-8 rounded-2xl shadow-2xl border border-slate-100">
+                        <h3 class="text-xl font-bold text-dark mb-1">Cek Tarif & Booking Cepat</h3>
+                        <p class="text-xs text-slate-500 mb-6">Isi formulir di bawah untuk langsung terhubung dengan admin kami.</p>
+                        
+                        <form id="quick-booking-form" class="space-y-4">
+                            <div>
+                                <label class="block text-xs font-semibold text-slate-700 uppercase mb-1">Nama Lengkap</label>
+                                <input type="text" id="cust-name" required placeholder="Contoh: Budi Santoso" class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:border-primary focus:ring-2 focus:ring-blue-100 outline-none text-sm transition">
+                            </div>
+
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                <div>
+                                    <label class="block text-xs font-semibold text-slate-700 uppercase mb-1">Pilih Armada</label>
+                                    <select id="car-select" class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:border-primary focus:ring-2 focus:ring-blue-100 outline-none text-sm bg-white transition">
+                                        <!-- Diisi otomatis via JS -->
+                                    </select>
+                                </div>
+                                <div>
+                                    <label class="block text-xs font-semibold text-slate-700 uppercase mb-1">Paket Sewa</label>
+                                    <select id="service-type" class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:border-primary focus:ring-2 focus:ring-blue-100 outline-none text-sm bg-white transition">
+                                        <option value="Lepas Kunci">Lepas Kunci</option>
+                                        <option value="Dengan Supir (+Rp 150rb/hari)">Dengan Supir (+Rp 150rb/hari)</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                <div>
+                                    <label class="block text-xs font-semibold text-slate-700 uppercase mb-1">Tanggal Mulai</label>
+                                    <input type="date" id="start-date" required class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:border-primary focus:ring-2 focus:ring-blue-100 outline-none text-sm transition">
+                                </div>
+                                <div>
+                                    <label class="block text-xs font-semibold text-slate-700 uppercase mb-1">Durasi (Hari)</label>
+                                    <input type="number" id="duration" min="1" max="30" value="1" required class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:border-primary focus:ring-2 focus:ring-blue-100 outline-none text-sm transition">
+                                </div>
+                            </div>
+
+                            <div>
+                                <label class="block text-xs font-semibold text-slate-700 uppercase mb-1">Area Penjemputan / Pengantaran</label>
+                                <select id="pickup-area" class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:border-primary focus:ring-2 focus:ring-blue-100 outline-none text-sm bg-white transition">
+                                    <option value="Ambil di Garasi (Margonda)">Ambil di Garasi (Margonda)</option>
+                                    <option value="Beji / Kukusan / UI">Beji / Kukusan / UI</option>
+                                    <option value="Sukmajaya / GDC">Sukmajaya / Grand Depok City</option>
+                                    <option value="Cinere / Limo">Cinere / Limo</option>
+                                    <option value="Sawangan / Bojongsari">Sawangan / Bojongsari</option>
+                                    <option value="Cimanggis / Tapos / Cibubur">Cimanggis / Tapos / Cibubur</option>
+                                    <option value="Pancoran Mas / Pitara">Pancoran Mas / Pitara</option>
+                                </select>
+                            </div>
+
+                            <!-- Estimasi Harga Box -->
+                            <div class="bg-blue-50 border border-blue-100 p-4 rounded-xl flex justify-between items-center">
+                                <div>
+                                    <span class="block text-xs text-slate-500 font-medium">Estimasi Total Biaya</span>
+                                    <span class="text-xs text-blue-600">*Belum termasuk BBM & Tol</span>
+                                </div>
+                                <div class="text-right">
+                                    <span id="estimated-price" class="text-xl font-extrabold text-primary">Rp 350.000</span>
+                                </div>
+                            </div>
+
+                            <button type="submit" class="w-full bg-green-600 hover:bg-green-700 text-white font-bold py-3.5 px-6 rounded-xl shadow-lg shadow-green-600/20 transition flex items-center justify-center space-x-2">
+                                <i class="fa-brands fa-whatsapp text-xl"></i>
+                                <span>Lanjut Booking via WhatsApp</span>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Daftar Armada Section -->
+    <section id="armada" class="py-20 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-12">
+                <span class="text-primary font-bold text-sm uppercase tracking-wider">Pilihan Kendaraan</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-dark mt-2 mb-4">Armada Terbaik & Terawat</h2>
+                <p class="text-slate-600">Semua unit kami rutin diservis di bengkel resmi, wangi, bersih, dan siap menemani perjalanan bisnis maupun liburan keluarga Anda.</p>
+            </div>
+
+            <!-- Filter Kategori -->
+            <div class="flex flex-wrap justify-center gap-2 sm:gap-3 mb-10" id="filter-buttons">
+                <button data-filter="all" class="filter-btn active bg-primary text-white px-5 py-2.5 rounded-xl text-sm font-semibold shadow-sm transition">Semua Mobil</button>
+                <button data-filter="City Car" class="filter-btn bg-white text-slate-600 hover:bg-slate-100 border border-slate-200 px-5 py-2.5 rounded-xl text-sm font-semibold transition">City Car</button>
+                <button data-filter="MPV" class="filter-btn bg-white text-slate-600 hover:bg-slate-100 border border-slate-200 px-5 py-2.5 rounded-xl text-sm font-semibold transition">MPV Keluarga</button>
+                <button data-filter="SUV" class="filter-btn bg-white text-slate-600 hover:bg-slate-100 border border-slate-200 px-5 py-2.5 rounded-xl text-sm font-semibold transition">SUV & Premium</button>
+                <button data-filter="Minibus" class="filter-btn bg-white text-slate-600 hover:bg-slate-100 border border-slate-200 px-5 py-2.5 rounded-xl text-sm font-semibold transition">Minibus / Rombongan</button>
+            </div>
+
+            <!-- Grid Kartu Mobil -->
+            <div id="car-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Kartu mobil akan di-render melalui JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Layanan & Keunggulan Section -->
+    <section id="layanan" class="py-20 bg-white border-y border-slate-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-primary font-bold text-sm uppercase tracking-wider">Mengapa Memilih Kami?</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-dark mt-2 mb-4">Layanan Rental Mobil Terbaik di Depok</h2>
+                <p class="text-slate-600">Komitmen kami memberikan pengalaman berkendara yang aman, nyaman, dengan proses administrasi yang tidak berbelit-belit.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Fitur 1 -->
+                <div class="p-6 rounded-2xl bg-slate-50 border border-slate-100 hover:shadow-lg transition">
+                    <div class="w-12 h-12 bg-blue-100 text-primary rounded-xl flex items-center justify-center text-xl mb-5">
+                        <i class="fa-solid fa-key"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-dark mb-2">Lepas Kunci / Supir</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">Fleksibilitas penuh. Sewa lepas kunci untuk privasi maksimal atau gunakan jasa driver ramah kami yang hafal rute Jabodetabek.</p>
+                </div>
+
+                <!-- Fitur 2 -->
+                <div class="p-6 rounded-2xl bg-slate-50 border border-slate-100 hover:shadow-lg transition">
+                    <div class="w-12 h-12 bg-amber-100 text-amber-600 rounded-xl flex items-center justify-center text-xl mb-5">
+                        <i class="fa-solid fa-truck-fast"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-dark mb-2">Antar Jemput Unit</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">Gratis antar jemput unit ke rumah, kantor, stasiun KRL (UI, Pondok Cina, Depok Baru), atau terminal di wilayah Depok.</p>
+                </div>
+
+                <!-- Fitur 3 -->
+                <div class="p-6 rounded-2xl bg-slate-50 border border-slate-100 hover:shadow-lg transition">
+                    <div class="w-12 h-12 bg-green-100 text-green-600 rounded-xl flex items-center justify-center text-xl mb-5">
+                        <i class="fa-solid fa-shield-halved"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-dark mb-2">Asuransi & Terawat</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">Seluruh armada dilindungi asuransi All Risk dan selalu melalui pengecekan mesin, ban, serta kebersihan sebelum diserahkan.</p>
+                </div>
+
+                <!-- Fitur 4 -->
+                <div class="p-6 rounded-2xl bg-slate-50 border border-slate-100 hover:shadow-lg transition">
+                    <div class="w-12 h-12 bg-purple-100 text-purple-600 rounded-xl flex items-center justify-center text-xl mb-5">
+                        <i class="fa-solid fa-plane-departure"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-dark mb-2">Drop Off Bandara</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">Layanan antar/jemput tepat waktu dari Depok menuju Bandara Soekarno-Hatta (CGK) maupun Halim Perdanakusuma (HLP).</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Syarat & Ketentuan + FAQ -->
+    <section id="syarat" class="py-20 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                <!-- Syarat Lepas Kunci -->
+                <div>
+                    <span class="text-primary font-bold text-sm uppercase tracking-wider">Informasi Penting</span>
+                    <h2 class="text-3xl font-extrabold text-dark mt-2 mb-6">Syarat Sewa Lepas Kunci</h2>
+                    <div class="bg-white p-6 sm:p-8 rounded-2xl shadow-sm border border-slate-200 space-y-4">
+                        <div class="flex items-start space-x-3">
+                            <i class="fa-solid fa-circle-check text-green-500 mt-1"></i>
+                            <div>
+                                <h4 class="font-bold text-dark text-sm">E-KTP Asli & SIM A Aktif</h4>
+                                <p class="text-xs text-slate-600 mt-0.5">Wajib memiliki SIM A yang masih berlaku sesuai dengan jenis kendaraan yang disewa.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start space-x-3">
+                            <i class="fa-solid fa-circle-check text-green-500 mt-1"></i>
+                            <div>
+                                <h4 class="font-bold text-dark text-sm">Dokumen Pendukung (Pilih 2)</h4>
+                                <p class="text-xs text-slate-600 mt-0.5">Kartu Keluarga (KK), NPWP, ID Card Karyawan / Kartu Tanda Mahasiswa (KTM UI/Gunadarma/dll), atau Paspor.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start space-x-3">
+                            <i class="fa-solid fa-circle-check text-green-500 mt-1"></i>
+                            <div>
+                                <h4 class="font-bold text-dark text-sm">Akun Media Sosial Aktif</h4>
+                                <p class="text-xs text-slate-600 mt-0.5">Verifikasi akun Instagram atau LinkedIn pribadi untuk proses validasi data penyewa baru.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start space-x-3">
+                            <i class="fa-solid fa-circle-check text-green-500 mt-1"></i>
+                            <div>
+                                <h4 class="font-bold text-dark text-sm">Bersedia Difoto Saat Serah Terima</h4>
+                                <p class="text-xs text-slate-600 mt-0.5">Dokumentasi serah terima unit dan pengecekan kondisi fisik mobil bersama petugas kami.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FAQ Accordion -->
+                <div>
+                    <span class="text-primary font-bold text-sm uppercase tracking-wider">Tanya Jawab</span>
+                    <h2 class="text-3xl font-extrabold text-dark mt-2 mb-6">Pertanyaan Sering Diajukan</h2>
+                    <div class="space-y-3" id="faq-container">
+                        <!-- FAQ 1 -->
+                        <div class="bg-white rounded-2xl border border-slate-200 overflow-hidden">
+                            <button class="faq-btn w-full px-6 py-4 text-left font-bold text-dark text-sm flex justify-between items-center focus:outline-none">
+                                <span>Bagaimana hitungan durasi sewa per hari?</span>
+                                <i class="fa-solid fa-chevron-down text-slate-400 transition-transform duration-200"></i>
+                            </button>
+                            <div class="faq-content hidden px-6 pb-4 text-xs sm:text-sm text-slate-600 border-t border-slate-100 pt-3">
+                                Hitungan sewa per hari adalah <strong>24 jam</strong> terhitung sejak jam serah terima kendaraan. Untuk paket dengan supir, hitungan normal adalah 12 jam atau Full Day (hingga pukul 23.00 WIB).
+                            </div>
+                        </div>
+
+                        <!-- FAQ 2 -->
+                        <div class="bg-white rounded-2xl border border-slate-200 overflow-hidden">
+                            <button class="faq-btn w-full px-6 py-4 text-left font-bold text-dark text-sm flex justify-between items-center focus:outline-none">
+                                <span>Apakah bisa diantar ke area luar Depok?</span>
+                                <i class="fa-solid fa-chevron-down text-slate-400 transition-transform duration-200"></i>
+                            </button>
+                            <div class="faq-content hidden px-6 pb-4 text-xs sm:text-sm text-slate-600 border-t border-slate-100 pt-3">
+                                Bisa! Gratis biaya antar-jemput untuk area Kota Depok (Margonda, Beji, Cinere, Sawangan, Sukmajaya, Cimanggis). Untuk area Jakarta Selatan, Cibubur, atau Bogor dikenakan biaya operasional ringan mulai Rp 50.000.
+                            </div>
+                        </div>
+
+                        <!-- FAQ 3 -->
+                        <div class="bg-white rounded-2xl border border-slate-200 overflow-hidden">
+                            <button class="faq-btn w-full px-6 py-4 text-left font-bold text-dark text-sm flex justify-between items-center focus:outline-none">
+                                <span>Apakah ada biaya overtime jika telat mengembalikan?</span>
+                                <i class="fa-solid fa-chevron-down text-slate-400 transition-transform duration-200"></i>
+                            </button>
+                            <div class="faq-content hidden px-6 pb-4 text-xs sm:text-sm text-slate-600 border-t border-slate-100 pt-3">
+                                Kami memberikan toleransi keterlambatan selama 1 jam. Jika melebihi batas tersebut, dikenakan biaya overtime sebesar 10% dari harga sewa harian per jamnya. Jika lebih dari 5 jam akan dihitung sewa 1 hari penuh.
+                            </div>
+                        </div>
+
+                        <!-- FAQ 4 -->
+                        <div class="bg-white rounded-2xl border border-slate-200 overflow-hidden">
+                            <button class="faq-btn w-full px-6 py-4 text-left font-bold text-dark text-sm flex justify-between items-center focus:outline-none">
+                                <span>Apakah melayani sewa mingguan atau bulanan perusahaan?</span>
+                                <i class="fa-solid fa-chevron-down text-slate-400 transition-transform duration-200"></i>
+                            </button>
+                            <div class="faq-content hidden px-6 pb-4 text-xs sm:text-sm text-slate-600 border-t border-slate-100 pt-3">
+                                Sangat bisa! Kami menyediakan harga spesial diskon hingga 25% untuk penyewaan mingguan, bulanan, maupun kontrak operasional perusahaan (B2B) dengan faktur resmi.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lokasi & Kontak Section -->
+    <section id="kontak" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-slate-900 rounded-3xl overflow-hidden shadow-xl grid grid-cols-1 lg:grid-cols-12">
+                <div class="lg:col-span-6 p-8 sm:p-12 text-white flex flex-col justify-between">
+                    <div>
+                        <span class="text-amber-400 font-bold text-xs uppercase tracking-wider">Kunjungi Garasi Kami</span>
+                        <h2 class="text-3xl font-extrabold mt-2 mb-4">Depok Trans Rent Car</h2>
+                        <p class="text-slate-300 text-sm mb-8 leading-relaxed">
+                            Silakan datang langsung ke pool/garasi kami untuk melihat unit secara langsung atau berkonsultasi mengenai kebutuhan transportasi Anda.
+                        </p>
+
+                        <div class="space-y-5">
+                            <div class="flex items-start space-x-4">
+                                <div class="w-10 h-10 rounded-xl bg-white/10 flex items-center justify-center text-amber-400 shrink-0">
+                                    <i class="fa-solid fa-map-location-dot"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-sm">Alamat Garasi Utama</h4>
+                                    <p class="text-xs text-slate-300 mt-1">Jl. Margonda Raya No. 288, Kemiri Muka, Kecamatan Beji, Kota Depok, Jawa Barat 16423</p>
+                                </div>
+                            </div>
+
+                            <div class="flex items-start space-x-4">
+                                <div class="w-10 h-10 rounded-xl bg-white/10 flex items-center justify-center text-amber-400 shrink-0">
+                                    <i class="fa-solid fa-phone-volume"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-sm">Telepon & WhatsApp (24 Jam)</h4>
+                                    <p class="text-xs text-slate-300 mt-1">+62 812-3456-7890 / (021) 7720-XXXX</p>
+                                </div>
+                            </div>
+
+                            <div class="flex items-start space-x-4">
+                                <div class="w-10 h-10 rounded-xl bg-white/10 flex items-center justify-center text-amber-400 shrink-0">
+                                    <i class="fa-solid fa-clock"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-sm">Jam Operasional Kantor</h4>
+                                    <p class="text-xs text-slate-300 mt-1">Senin - Minggu: 06.00 - 23.00 WIB (Layanan darurat 24 Jam)</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mt-10 pt-6 border-t border-white/10 flex flex-wrap gap-3">
+                        <a href="https://wa.me/6281234567890" target="_blank" class="bg-green-600 hover:bg-green-700 text-white text-sm font-semibold px-5 py-3 rounded-xl transition flex items-center space-x-2">
+                            <i class="fa-brands fa-whatsapp text-lg"></i>
+                            <span>Hubungi Admin 1</span>
+                        </a>
+                        <a href="https://maps.google.com/?q=Margonda+Depok" target="_blank" class="bg-white/10 hover:bg-white/20 text-white text-sm font-semibold px-5 py-3 rounded-xl transition flex items-center space-x-2">
+                            <i class="fa-solid fa-diamond-turn-right"></i>
+                            <span>Buka Google Maps</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Map Embed Placeholder / Visual -->
+                <div class="lg:col-span-6 bg-slate-800 relative min-h-[320px]">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3965.241610439675!2d106.82880157499155!3d-6.362768593627285!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69ec1a804e8b85%3A0xd7bf80e1977cea07!2sJl.%20Margonda%2C%20Kota%20Depok%2C%20Jawa%20Barat!5e0!3m2!1sid!2sid!4v1700000000000!5m2!1sid!2sid" 
+                        class="w-full h-full border-0 filter contrast-105" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-950 text-slate-400 py-12 border-t border-slate-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row justify-between items-center gap-6">
+                <div class="flex items-center space-x-3">
+                    <div class="w-9 h-9 bg-primary rounded-lg flex items-center justify-center text-white">
+                        <i class="fa-solid fa-car-side"></i>
+                    </div>
+                    <span class="font-bold text-lg text-white">Depok<span class="text-primary">Trans</span></span>
+                </div>
+                <p class="text-xs text-center md:text-left">
+                    &copy; 2026 Depok Trans Rent Car. Jasa Sewa Mobil Terpercaya di Kota Depok. Hak Cipta Dilindungi.
+                </p>
+                <div class="flex space-x-4">
+                    <a href="#" class="w-9 h-9 rounded-full bg-slate-900 hover:bg-primary hover:text-white flex items-center justify-center transition"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" class="w-9 h-9 rounded-full bg-slate-900 hover:bg-primary hover:text-white flex items-center justify-center transition"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" class="w-9 h-9 rounded-full bg-slate-900 hover:bg-primary hover:text-white flex items-center justify-center transition"><i class="fa-brands fa-tiktok"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/6281234567890?text=Halo%20Depok%20Trans,%20saya%20mau%20booking%20mobil" target="_blank" class="fixed bottom-6 right-6 z-50 bg-green-500 hover:bg-green-600 text-white w-14 h-14 rounded-full shadow-2xl flex items-center justify-center text-3xl transition transform hover:scale-110" aria-label="Chat WhatsApp">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <!-- Custom Notification Toast (Pengganti alert) -->
+    <div id="toast-notification" class="fixed bottom-6 left-1/2 transform -translate-x-1/2 z-50 hidden bg-slate-900 text-white px-6 py-3 rounded-xl shadow-2xl text-sm font-medium flex items-center space-x-3 transition-all">
+        <i class="fa-solid fa-circle-info text-amber-400"></i>
+        <span id="toast-message">Pesan notifikasi</span>
+    </div>
+
+    <!-- JavaScript Logic -->
+    <script>
+        // Data Armada Mobil
+        const carsData = [
+            {
+                id: 1,
+                name: "Honda Brio RS",
+                category: "City Car",
+                transmission: "Matic / Manual",
+                seats: "5 Kursi",
+                luggage: "2 Koper",
+                price: 350000,
+                year: "2023",
+                badge: "Terlaris",
+                image: "https://placehold.co/600x400/1e293b/ffffff?text=Honda+Brio+RS"
+            },
+            {
+                id: 2,
+                name: "Toyota All New Avanza",
+                category: "MPV",
+                transmission: "Matic (CVT)",
+                seats: "7 Kursi",
+                luggage: "3 Koper",
+                price: 450000,
+                year: "2024",
+                badge: "Favorit Keluarga",
+                image: "https://placehold.co/600x400/1e3a8a/ffffff?text=Toyota+All+New+Avanza"
+            },
+            {
+                id: 3,
+                name: "Mitsubishi Xpander Ultimate",
+                category: "MPV",
+                transmission: "Matic (CVT)",
+                seats: "7 Kursi",
+                luggage: "3 Koper",
+                price: 500000,
+                year: "2023",
+                badge: "Nyaman",
+                image: "https://placehold.co/600x400/0f172a/ffffff?text=Mitsubishi+Xpander"
+            },
+            {
+                id: 4,
+                name: "Toyota Innova Zenix Hybrid",
+                category: "MPV",
+                transmission: "Matic",
+                seats: "7 Kursi",
+                luggage: "4 Koper",
+                price: 850000,
+                year: "2024",
+                badge: "Premium MPV",
+                image: "https://placehold.co/600x400/1e293b/ffffff?text=Toyota+Innova+Zenix"
+            },
+            {
+                id: 5,
+                name: "Toyota Fortuner GR Sport",
+                category: "SUV",
+                transmission: "Matic",
+                seats: "7 Kursi",
+                luggage: "4 Koper",
+                price: 1300000,
+                year: "2023",
+                badge: "VIP / Bisnis",
+                image: "https://placehold.co/600x400/0f172a/ffffff?text=Toyota+Fortuner+GR"
+            },
+            {
+                id: 6,
+                name: "Toyota Hiace Commuter",
+                category: "Minibus",
+                transmission: "Manual",
+                seats: "15 Kursi",
+                luggage: "8 Koper",
+                price: 1400000,
+                year: "2023",
+                badge: "Rombongan + Supir",
+                image: "https://placehold.co/600x400/1e3a8a/ffffff?text=Toyota+Hiace+Commuter"
+            }
+        ];
+
+        // Nomor WhatsApp Admin (Ganti dengan nomor asli)
+        const adminWhatsApp = "6281234567890";
+
+        // Format Rupiah
+        function formatRupiah(number) {
+            return new Intl.NumberFormat('id-ID', {
+                style: 'currency',
+                currency: 'IDR',
+                minimumFractionDigits: 0
+            }).format(number);
+        }
+
+        // Tampilkan Notifikasi Toast
+        function showToast(message) {
+            const toast = document.getElementById('toast-notification');
+            const toastMsg = document.getElementById('toast-message');
+            toastMsg.textContent = message;
+            toast.classList.remove('hidden');
+            setTimeout(() => {
+                toast.classList.add('hidden');
+            }, 3500);
+        }
+
+        // Render Kartu Armada
+        const carGrid = document.getElementById('car-grid');
+        const carSelect = document.getElementById('car-select');
+
+        function renderCars(filter = 'all') {
+            carGrid.innerHTML = '';
+            const filteredCars = filter === 'all' 
+                ? carsData 
+                : carsData.filter(car => car.category === filter);
+
+            filteredCars.forEach(car => {
+                const card = document.createElement('div');
+                card.className = 'bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm hover:shadow-xl transition duration-300 flex flex-col justify-between group';
+                card.innerHTML = `
+                    <div>
+                        <div class="relative overflow-hidden bg-slate-100 h-52">
+                            <img src="${car.image}" alt="${car.name}" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                            <span class="absolute top-3 left-3 bg-primary text-white text-xs font-bold px-3 py-1 rounded-full shadow">
+                                ${car.badge}
+                            </span>
+                            <span class="absolute top-3 right-3 bg-white/90 backdrop-blur text-slate-800 text-xs font-bold px-2.5 py-1 rounded-lg">
+                                Th. ${car.year}
+                            </span>
+                        </div>
+                        <div class="p-6">
+                            <div class="flex justify-between items-start mb-2">
+                                <div>
+                                    <span class="text-xs font-semibold text-primary uppercase tracking-wider">${car.category}</span>
+                                    <h3 class="text-xl font-bold text-dark">${car.name}</h3>
+                                </div>
+                            </div>
+                            
+                            <!-- Spesifikasi -->
+                            <div class="grid grid-cols-3 gap-2 py-4 my-3 border-y border-slate-100 text-xs text-slate-600">
+                                <div class="flex items-center space-x-1.5">
+                                    <i class="fa-solid fa-gears text-slate-400"></i>
+                                    <span>${car.transmission.split(' ')[0]}</span>
+                                </div>
+                                <div class="flex items-center space-x-1.5">
+                                    <i class="fa-solid fa-users text-slate-400"></i>
+                                    <span>${car.seats}</span>
+                                </div>
+                                <div class="flex items-center space-x-1.5">
+                                    <i class="fa-solid fa-suitcase text-slate-400"></i>
+                                    <span>${car.luggage}</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="px-6 pb-6 pt-0 flex items-center justify-between">
+                        <div>
+                            <span class="block text-xs text-slate-400">Mulai dari</span>
+                            <span class="text-lg font-extrabold text-dark">${formatRupiah(car.price)}</span>
+                            <span class="text-xs text-slate-500">/hari</span>
+                        </div>
+                        <button onclick="selectCarForBooking(${car.id})" class="bg-slate-900 hover:bg-primary text-white text-sm font-semibold px-4 py-2.5 rounded-xl transition flex items-center space-x-2">
+                            <span>Pilih Mobil</span>
+                            <i class="fa-solid fa-arrow-right text-xs"></i>
+                        </button>
+                    </div>
+                `;
+                carGrid.appendChild(card);
+            });
+        }
+
+        // Isi Dropdown Pilihan Mobil di Form Booking
+        function populateCarSelect() {
+            carSelect.innerHTML = '';
+            carsData.forEach(car => {
+                const option = document.createElement('option');
+                option.value = car.id;
+                option.textContent = `${car.name} (${formatRupiah(car.price)}/hr)`;
+                carSelect.appendChild(option);
+            });
+        }
+
+        // Fungsi ketika tombol "Pilih Mobil" di kartu diklik
+        window.selectCarForBooking = function(carId) {
+            carSelect.value = carId;
+            calculateEstimate();
+            const bookingSection = document.getElementById('booking-section');
+            bookingSection.scrollIntoView({ behavior: 'smooth' });
+            showToast("Armada dipilih! Silakan lengkapi tanggal sewa.");
+        };
+
+        // Kalkulasi Estimasi Biaya Sewa
+        const serviceTypeSelect = document.getElementById('service-type');
+        const durationInput = document.getElementById('duration');
+        const estimatedPriceEl = document.getElementById('estimated-price');
+
+        function calculateEstimate() {
+            const selectedCarId = parseInt(carSelect.value);
+            const car = carsData.find(c => c.id === selectedCarId);
+            if (!car) return;
+
+            const days = Math.max(1, parseInt(durationInput.value) || 1);
+            const isWithDriver = serviceTypeSelect.value.includes("Dengan Supir");
+            const driverFee = isWithDriver ? 150000 : 0;
+
+            // Khusus Hiace wajib dengan supir
+            if (car.category === "Minibus" && !isWithDriver) {
+                serviceTypeSelect.value = "Dengan Supir (+Rp 150rb/hari)";
+                showToast("Unit Minibus (Hiace) sudah termasuk jasa supir.");
+            }
+
+            const total = (car.price + (car.category === "Minibus" ? 0 : driverFee)) * days;
+            estimatedPriceEl.textContent = formatRupiah(total);
+        }
+
+        // Event Listeners untuk Kalkulator
+        carSelect.addEventListener('change', calculateEstimate);
+        serviceTypeSelect.addEventListener('change', calculateEstimate);
+        durationInput.addEventListener('input', calculateEstimate);
+
+        // Submit Form ke WhatsApp
+        document.getElementById('quick-booking-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const name = document.getElementById('cust-name').value.trim();
+            const selectedCarId = parseInt(carSelect.value);
+            const car = carsData.find(c => c.id === selectedCarId);
+            const service = serviceTypeSelect.value;
+            const startDate = document.getElementById('start-date').value;
+            const duration = durationInput.value;
+            const area = document.getElementById('pickup-area').value;
+            const estimate = estimatedPriceEl.textContent;
+
+            const message = `Halo *Depok Trans*, saya ingin memesan rental mobil dengan detail berikut:%0A%0A` +
+                            `• *Nama:* ${name}%0A` +
+                            `• *Armada:* ${car.name}%0A` +
+                            `• *Paket:* ${service}%0A` +
+                            `• *Tanggal Mulai:* ${startDate}%0A` +
+                            `• *Durasi:* ${duration} Hari%0A` +
+                            `• *Area Antar/Jemput:* ${area}%0A` +
+                            `• *Estimasi Biaya:* ${estimate}%0A%0A` +
+                            `Mohon informasi ketersediaan unitnya. Terima kasih!`;
+
+            const waUrl = `https://wa.me/${adminWhatsApp}?text=${message}`;
+            window.open(waUrl, '_blank');
+        });
+
+        // Filter Kategori Mobil
+        const filterBtns = document.querySelectorAll('.filter-btn');
+        filterBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                // Reset styling tombol
+                filterBtns.forEach(b => {
+                    b.classList.remove('bg-primary', 'text-white', 'shadow-sm');
+                    b.classList.add('bg-white', 'text-slate-600', 'border', 'border-slate-200');
+                });
+                // Aktifkan tombol yang diklik
+                btn.classList.remove('bg-white', 'text-slate-600', 'border', 'border-slate-200');
+                btn.classList.add('bg-primary', 'text-white', 'shadow-sm');
+
+                const category = btn.getAttribute('data-filter');
+                renderCars(category);
+            });
+        });
+
+        // Mobile Menu Toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Tutup mobile menu saat link diklik
+        mobileMenu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // FAQ Accordion
+        const faqBtns = document.querySelectorAll('.faq-btn');
+        faqBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                const content = btn.nextElementSibling;
+                const icon = btn.querySelector('i');
+                
+                content.classList.toggle('hidden');
+                icon.classList.toggle('rotate-180');
+            });
+        });
+
+        // Set default tanggal hari ini pada input date
+        const today = new Date().toISOString().split('T')[0];
+        document.getElementById('start-date').value = today;
+        document.getElementById('start-date').min = today;
+
+        // Inisialisasi Halaman
+        renderCars();
+        populateCarSelect();
+        calculateEstimate();
+    </script>
+</body>
+</html>
